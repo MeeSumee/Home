@@ -1,0 +1,20 @@
+.cache/
+.cloud/
+.HA_VERSION
+.ha_run.lock
+.hass_configurator_prefs.json
+.shopping_list.json
+.storage/
+backups/
+deps/
+home-assistant*
+image/
+[sS][eE][cC][rR][eE][tT][sS].[yY][aA][mM][lL]
+[sS][eE][cC][rR][eE][tT][sS].[yY][mM][lL]
+[sS][eE][cC][rR][eE][tT][sS].*.[yY][aA][mM][lL]
+[sS][eE][cC][rR][eE][tT][sS].*.[yY][mM][lL]
+themes/Frosted Glass/*
+!/themes/Frosted Glass/Frosted Glass Dark Big Fonts.yaml
+tts/
+www/
+zigbee*

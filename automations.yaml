@@ -1,0 +1,40 @@
+- id: '1797221713978'
+  alias: Turn off Christmas Lights
+  description: ''
+  triggers:
+  - trigger: time
+    at: '22:00:00'
+    weekday:
+    - sun
+    - mon
+    - tue
+    - wed
+    - thu
+  conditions: []
+  actions:
+  - action: switch.turn_off
+    metadata: {}
+    target:
+      entity_id: switch.ikea_of_sweden_inspelning_smart_plug
+    data: {}
+  mode: single
+- id: '1797221767810'
+  alias: Turn on Christmas Lights
+  description: ''
+  triggers:
+  - trigger: time
+    at: 07:00:00
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+  conditions: []
+  actions:
+  - action: switch.turn_on
+    metadata: {}
+    target:
+      entity_id: switch.ikea_of_sweden_inspelning_smart_plug
+    data: {}
+  mode: single
