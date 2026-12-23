@@ -1,0 +1,6 @@
+# gitignore all esphome builder files
+.esphome/
+.device-builder*
+.receiver_peers.json
+.offloader_pairings.json
+.DS_Store
